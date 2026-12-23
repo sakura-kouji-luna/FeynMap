@@ -1,0 +1,189 @@
+[hidden] {display:none!important}
+body {height:100dvh;overflow:hidden;background:#0c1424;color:#e8eef9}
+button,input,select,textarea {font-family:inherit}
+button:focus-visible,select:focus-visible {outline:2px solid #6abaff;outline-offset:2px}
+button {touch-action:manipulation}
+.brand-logo {background:center/100% url(icon.svg);font-size:0;border-radius:0}
+.brand,.topbar-actions {flex-shrink:0}
+.brand-title {white-space:nowrap}
+.brand-sub {font-size:11px;letter-spacing:.5px;margin-top:3px}
+.topbar {background:#111e32;flex-wrap:nowrap;gap:12px;padding:10px 20px;height:auto;min-height:62px}
+.topbar-actions {gap:6px;flex-wrap:nowrap}
+.topbar-actions .btn {padding:8px 10px;white-space:nowrap}
+.course-switcher {min-width:0;flex-wrap:nowrap;white-space:nowrap;overflow:auto;scrollbar-width:thin;border-radius:13px;scrollbar-color:#364c6c transparent}
+#presetTabs,#savedLectureTabs {flex-wrap:nowrap!important}
+.course-tab {border-radius:9px}
+#studyNav {display:flex;gap:6px;align-items:center;padding:0 20px;height:49px;flex-shrink:0;background:#111e32;border-bottom:1px solid #293953}
+#studyNav button {display:flex;align-items:center;justify-content:center;gap:8px;height:100%;font-size:14px;color:#9faec7;font-weight:600;cursor:pointer;background:none;border:0;position:relative;padding:0 16px}
+#studyNav button:hover {color:#dceaff}
+#studyNav button[aria-current=page] {color:#83baff}
+#studyNav button[aria-current=page]:after {content:"";position:absolute;bottom:0;height:3px;width:calc(100% - 24px);border-radius:4px 4px 0 0;background:#65acff}
+#studyNav svg {width:18px;height:18px}
+#studyNav [data-page=teach],#mobilePicker,#mobileList {display:none}
+#dueCount {background:#f9bd68;color:#382711;font-size:11px;min-width:18px;border-radius:12px;padding:3px 5px}
+.local-note {margin-left:auto;color:#93a8c4;font-size:12px}
+.local-note:before {content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:#51d9b6;margin:0 7px 2px}
+.workspace {min-height:0;grid-template-columns:minmax(0,1fr) clamp(385px,33vw,490px)}
+.stage-left {background:radial-gradient(#2a3c54 0.8px,transparent 1px) 0 0/22px 22px,#0f1a2c}
+.graph-svg-container {touch-action:none;min-height:0}
+.stage-right {background:#172338}
+#studyPanel {overflow-y:auto;flex:1;min-height:0;overscroll-behavior:contain;background:radial-gradient(ellipse at 22% 0,#172b48,transparent 65%),#0c1424}
+.study-wrap {max-width:1070px;margin:0 auto;padding:36px 34px 64px;line-height:1.6;font-size:14px;overflow-wrap:anywhere}
+.study-title {margin-bottom:24px}
+.subject {font-weight:600;color:#8dbcff;font-size:13px}
+.study-title h1 {font-size:28px;line-height:1.4;margin:7px 0;font-weight:700;letter-spacing:.3px}
+.study-wrap p {color:#aabbd3;font-size:14px;line-height:1.85;margin:12px 0 18px}
+.study-title p {margin:5px 0}
+.study-wrap h2 {font-size:18px;line-height:1.65}
+.study-wrap h3 {font-size:15px;margin:18px 0 10px}
+.study-wrap small {color:#a4b5ce;display:block;line-height:1.6;font-size:12px}
+.study-grid {display:grid;grid-template-columns:1.15fr 1fr;gap:18px}
+.tile,.metric {background:#17243a;border:1px solid #2b405d;border-radius:18px;padding:24px;min-width:0;box-shadow:0 12px 30px #030a161c}
+.study-grid .tile>h2 {margin-bottom:18px}
+.choices {display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}
+.choice,.answer,.steps button {cursor:pointer;font-size:14px;text-align:left;padding:16px;color:#d7e3f7;background:#101d31;border:1px solid #344866;border-radius:12px;line-height:1.6;overflow-wrap:anywhere;min-width:0}
+.choice small {margin-top:6px}
+.chosen,.steps .current {background:#1b3760!important;border-color:#6daaf8!important;color:white;box-shadow:0 0 0 1px #6daaf838 inset}
+.chosen small {color:#c2d9ff}
+.study-wrap button:hover {border-color:#6698d9}
+.study-wrap .btn {font-weight:600;padding:10px 17px;min-height:40px;font-size:14px;border-radius:10px}
+.btn-primary {background:#326fe0;border-color:#4285f8}
+.study-actions,.steps,.paper-head,.paper-foot,.attempt {display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.attempt,.paper-head,.paper-foot {justify-content:space-between}
+.attempt {padding:15px 0;border-bottom:1px solid #2c3d55;font-size:14px;color:#c0cee3}
+.attempt:last-of-type {margin-bottom:18px;border:0}
+.attempt b {color:#ebf4ff}
+.paper-head {font-size:15px;margin:6px 0 14px;color:#c1d7f2}
+.paper-head b {font-size:19px;color:#fff}
+.paper-foot {margin-top:24px}
+.paper-foot:first-child {margin-top:0}
+.question,.solution {margin:20px 0}
+.question h2 {margin-bottom:20px;font-size:19px}
+.answer {display:flex;align-items:center;gap:14px;font-size:15px;margin:10px 0;width:100%;padding:13px 16px}
+.answer b {min-width:29px;height:29px;display:grid;place-items:center;font-size:14px;background:#253857;color:#c7dafa;border-radius:8px}
+.answer.chosen b {background:#4688f5;color:white}
+.steps button {min-width:38px;text-align:center;padding:8px 10px}
+.steps .filled {background:#173e3d;border-color:#307a74;color:#79e5c9}
+.progress {height:7px;border-radius:6px;overflow:hidden;background:#2c405c}
+.progress i {display:block;background:linear-gradient(95deg,#4a86ff,#56dacf);height:100%;border-radius:inherit}
+.warn {color:#ffc386!important}
+.good {color:#70e4c0!important}
+.metrics {display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:0 0 18px}
+.metric {padding:18px 24px;color:#afc2dc;font-size:13px}
+.metric b {display:block;font-size:26px;line-height:1.35;color:#edf4ff;margin-top:5px;font-variant-numeric:tabular-nums}
+.metric:nth-child(2) b {color:#6be3cb}
+.plan-row {display:grid;grid-template-columns:1fr 28% auto;gap:24px;align-items:center;padding:18px 0;border-bottom:1px solid #30415c}
+.plan-row:last-child {border:none;padding-bottom:0}
+.plan-row small {margin-top:5px}
+.plan-row .progress {margin-top:6px}
+.dim {display:grid;grid-template-columns:55px auto 28px;align-items:center;gap:14px;margin:16px 0;color:#d4e0f0;font-size:14px}
+.dim b {text-align:right}
+.columns {display:flex;align-items:end;gap:6px;height:155px;margin:16px 0 24px;border-bottom:1px solid #374b68}
+.columns div {text-align:center;flex:1;min-width:0;font-size:13px}
+.columns small {white-space:nowrap;padding:5px 0;font-size:11px}
+.columns i {display:block;margin:6px auto 0;width:65%;max-width:44px;border-radius:6px 6px 0 0;background:linear-gradient(#69dcce,#497efe)}
+@media(max-width:1150px){
+ .topbar {flex-wrap:wrap;padding:9px 14px 6px;gap:7px}
+ .course-switcher {order:3;width:100%;justify-content:flex-start;scrollbar-width:none;mask-image:linear-gradient(to right,black 94%,transparent)}
+ .course-tab {padding:7px 11px}
+ .status-bar-card {max-width:calc(100% - 65px);border-radius:14px}
+ .canvas-controls {padding:4px}
+ .stage-topbar {left:8px;right:8px;top:8px;gap:6px}
+ .stage-topbar .legend-mini {display:none}
+ .study-wrap {padding:26px}
+}
+@media(max-width:850px){
+ body {height:100vh;height:100dvh;overflow:hidden}
+ .brand-logo {width:28px;height:28px}
+ .brand {gap:7px}
+ .brand-sub {display:none}
+ .brand-title {font-size:14px}
+ .topbar {flex-shrink:0;gap:7px;padding:8px 10px 6px}
+ .topbar-actions {gap:4px}
+ .topbar-actions .btn {padding:7px 8px;font-size:12px;min-height:34px}
+ #btnOpenTests {display:none}
+ #btnOpenApiModal {font-size:0;gap:4px}
+ #btnOpenApiModal:after {content:"设置";font-size:12px}
+ #engineStatusText {display:none}
+ #engineStatusDot {margin:0}
+ .course-switcher {border:0;background:transparent;padding:1px 0;gap:5px;border-radius:0;position:relative}
+ .course-tab {font-size:12px;min-height:34px;padding:7px 10px}
+ #btnOpenImportModal {order:-1;background:#1d3757;border:1px solid #315582;color:#b3d6ff}
+ .saved-tab-btn,.saved-tab-del {min-height:32px}
+ #studyNav {order:10;height:auto;min-height:59px;gap:0;padding:0 2px env(safe-area-inset-bottom);border-top:1px solid #314360;border-bottom:0;background:#132036;justify-content:space-around}
+ #studyNav [data-page=teach] {display:flex}
+ #studyNav button {padding:8px 0 6px;flex:1;flex-direction:column;font-size:12px;gap:4px;white-space:nowrap}
+ #studyNav svg {width:20px;height:20px}
+ #studyNav button[aria-current=page]:after {top:0;height:2px;width:52%}
+ #dueCount {position:absolute;top:3px;left:calc(50% + 8px);font-size:10px;padding:1px 5px}
+ .local-note {display:none}
+ .local-note.warn {display:block;position:fixed;bottom:70px;background:#462f22;padding:7px;z-index:3}
+ .workspace {display:flex;flex-direction:column;overflow:hidden;min-height:0;flex:1}
+ .stage-left,.stage-right {height:100%;min-height:0;border:0}
+ body[data-page=graph] .stage-right,body[data-page=teach] .stage-left {display:none}
+ .stage-left {overflow:auto;background:#0e182b}
+ .stage-topbar {position:static;display:flex;background:#132139;padding:8px 10px;gap:6px}
+ .status-bar-card {display:grid;grid-template-columns:1fr auto;padding:0;background:none;backdrop-filter:none;border:none;flex:1;gap:6px;font-size:12px}
+ .status-bar-card>span:first-child {grid-column:1 / 3}
+ #btnSaveCurrentLecture {padding:6px 8px;font-size:11px}
+ .recommend-pill {font-size:11px;overflow:hidden;display:block;white-space:nowrap;text-overflow:ellipsis;padding:6px 9px}
+ .graph-svg-container {height:clamp(365px,53dvh,545px);background:radial-gradient(#243652 .8px,transparent 1px) 0 0/18px 18px,#0f1a2c;overflow:hidden}
+ .node-brief-bar {padding:12px 16px}
+ .brief-pitfall {display:none}
+ .brief-desc {font-size:12px;line-height:1.6}
+ #mobileList {display:block;background:#121e31;padding:6px 12px 12px}
+ #mobileList:before {content:"选择知识点开始讲解";display:block;font-size:12px;color:#96afcd;margin:10px 4px}
+ #mobileList button {border:none;background:none;color:#deeafa;width:100%;display:flex;align-items:center;text-align:left;gap:12px;min-height:48px;border-top:1px solid #263752;padding:9px 6px;font-size:14px}
+ #mobileList i {font-style:normal;color:#7293bb;font-size:12px}
+ #mobileList small {margin-left:auto;white-space:nowrap;color:#9db0cd}
+ #mobileList .picked span {color:#89beff;font-weight:600}
+ .stage-left {display:flex;flex-direction:column}
+ .stage-left>* {flex-shrink:0}
+ .stage-left .graph-svg-container {flex:none}
+ #mobileList {order:4}
+ #mobilePicker {display:block;flex-shrink:0;border:1px solid #38547a;background:#142744;color:#a4cdff;padding:7px 9px;font-size:15px;font-weight:600;margin:9px 12px 0;border-radius:9px;max-width:calc(100% - 24px)}
+ .chat-header {padding:6px 12px 8px;justify-content:flex-end;gap:0}
+ .chat-header>div:first-child {display:none}
+ .chat-messages {padding:11px 12px;gap:10px;min-height:38px}
+ .msg-bubble,.eval-card {max-width:100%;font-size:14px}
+ .chat-input-box {padding:8px 12px;gap:6px;max-height:63%}
+ .lesson-tools {flex-wrap:nowrap;gap:6px}
+ .lesson-tools .btn {padding:8px;font-size:12px}
+ #scaffoldHintStatus {display:none}
+ .scaffold-toolbar .btn {padding:4px 8px;font-size:11px}
+ #coachPanel {font-size:12px;max-height:90px}
+ #feynmanInput {font-size:16px;min-height:60px;height:70px}
+ .modal-box {max-height:92dvh;width:95%}
+ .modal-body,.modal-header,.modal-footer {padding:12px}
+ .modal-box input,.modal-box textarea {font-size:16px}
+ .modal-body {overflow:auto}
+ .study-wrap {padding:20px 15px 30px}
+ .study-title {margin-bottom:16px}
+ .study-title h1 {font-size:23px}
+ .study-title p,.study-wrap p {font-size:13px}
+ .subject {font-size:12px}
+ .study-grid {grid-template-columns:minmax(0,1fr);gap:12px}
+ .tile {padding:16px;border-radius:14px}
+ .choice {padding:11px}
+ .metrics {gap:6px;margin-bottom:12px}
+ .metric {padding:12px 9px;border-radius:12px;font-size:11px}
+ .metric b {font-size:19px}
+ .plan-row {grid-template-columns:1fr auto;gap:8px}
+ .plan-row>div:nth-child(2) {grid-row:2;grid-column:1/3;display:flex;align-items:center;gap:10px}
+ .plan-row .progress {flex:1}
+ .study-wrap .btn {font-size:13px;padding:9px 12px}
+ .question h2 {font-size:16px}
+ .answer {font-size:14px;padding:11px;gap:9px}
+ .paper-head b {font-size:16px}
+ .paper-head span {font-size:12px}
+ .paper-foot {gap:8px}
+ .paper-foot .study-actions {gap:6px}
+ .columns small {font-size:10px}
+ .attempt b {max-width:100%}
+}
+@media(max-width:850px) and (max-height:560px){
+ body[data-page=teach] .course-switcher,body[data-page=teach] .chat-header {display:none}
+ body[data-page=teach] .stage-right {overflow:auto}
+ .chat-input-box {overflow:visible;max-height:none}
+ .chat-messages {min-height:105px}
+}

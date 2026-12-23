@@ -1,0 +1,64 @@
+/* Controls shared by the lesson composer and import preview. */
+.lesson-tools,.coach-toggle,#micBtn,#fileDrop,.lesson-label {display:flex;align-items:center}
+.lesson-tools {gap:8px;flex-wrap:wrap}
+#micBtn {background:#1c3651;color:#93c5fd;border-color:#365d84;gap:6px;font-weight:600}
+#micBtn svg {width:16px;height:16px}
+#micBtn[aria-pressed=true] {background:#4c2336;color:#fecdd3;border-color:#b45369}
+#readBtn {padding:7px 10px}
+.coach-toggle {margin-left:auto;gap:6px;font-size:12px;color:#dbeafe;cursor:pointer}
+.coach-toggle input {accent-color:#60a5fa;width:15px;height:15px}
+#speechInfo,#fileInfo {font-size:12px;line-height:1.6;color:#a7c8fa;overflow-wrap:anywhere}
+#speechInfo[data-error=true],#fileInfo[data-error=true] {color:#fda4af}
+#coachPanel {font-size:12px;line-height:1.65;color:#cbd5e1;background:#14243a;padding:8px 11px;border-radius:8px;border-left:3px solid #619efa;max-height:136px;overflow:auto;overflow-wrap:anywhere}
+#coachMode {color:#93c5fd;margin-right:8px}
+#coachPanel[data-level=conflict] {background:#362937;border-color:#fda4af}
+#coachPanel[data-level=conflict] strong {color:#fda4af}
+#coachPanel[data-level=clear] {border-color:#34d399}
+#coachPanel[data-level=clear] strong {color:#6ee7b7}
+#coachFix {margin-top:3px;color:#f8fafc}
+#fileDrop {position:relative;border:1px dashed #5483bd;border-radius:12px;padding:18px 8px;flex-direction:column;gap:6px;background:#15263f;color:#bfdbfe;font-size:14px;cursor:pointer;text-align:center}
+#fileDrop:hover,#fileDrop:focus-within,#fileDrop.over {background:#1b355c;border-color:#93c5fd}
+#fileDrop input {opacity:0;position:absolute;inset:0;width:100%;height:100%;cursor:pointer}
+#fileDrop svg {height:25px;width:25px;color:#7eb6ff}
+#fileDrop span {color:#b1c4df;font-size:12px}
+#fileInfo {margin:8px 0 12px}
+#pageRange {margin-bottom:12px;font-size:13px}
+#pageRange input {background:var(--bg-input);color:var(--text-main);border:1px solid var(--border-light);border-radius:6px;padding:6px;width:72px}
+.lesson-label {margin-bottom:6px;font-size:13px;font-weight:600}
+#btnOpenImportModal {white-space:nowrap}
+.chat-input-box {gap:8px;padding:12px 15px;max-height:65%;overflow:auto;flex-shrink:0}
+.chat-input-box>* {flex-shrink:0}
+#chatMessages {min-height:64px}
+#feynmanInput {max-height:180px}
+@media (max-height:760px) {
+  .chat-input-box {gap:6px;padding:9px 12px}
+  #coachPanel {max-height:94px}
+  #feynmanInput {min-height:62px}
+}
+@media (max-width:1380px) {
+  .brand-sub {display:none}
+  .course-tab {padding:6px 9px}
+  .topbar {height:auto;min-height:62px;padding:9px 12px;gap:8px;flex-wrap:wrap}
+  .course-switcher {flex-wrap:wrap;border-radius:16px}
+}
+@media (max-width:840px) {
+  body {height:auto;overflow:auto}
+  .workspace {grid-template-columns:minmax(0,1fr);overflow:visible}
+  .stage-left {height:62vh;min-height:410px}
+  .stage-right {height:86vh;min-height:590px}
+  .stage-topbar,.canvas-controls,.status-bar-card {flex-wrap:wrap}
+  .legend-mini {display:none}
+  .topbar-actions {flex-wrap:wrap}
+  .brand-sub {display:none}
+  .chat-header {flex-wrap:wrap;gap:6px}
+  .chat-input-box {padding:10px}
+  .lesson-tools {gap:5px}
+}
+
+.graph-svg-container {min-height:0}
+.stage-topbar {flex-wrap:wrap}
+.status-bar-card,.canvas-controls {flex-shrink:0;max-width:100%}
+@media (max-width:1390px) {
+  .legend-mini {display:none}
+  .status-bar-card {flex-wrap:wrap;gap:6px;border-radius:16px}
+}

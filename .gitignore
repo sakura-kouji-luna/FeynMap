@@ -1,0 +1,20 @@
+# 严禁将包含真实 API Key 的 .env 提交至代码仓库
+.env
+*.env.local
+__pycache__/
+*.py[cod]
+.vscode/
+.idea/
+
+# Local credentials, caches, personal lectures and release artifacts
+.env.*
+!.env.example
+.wrangler/
+.venv/
+node_modules/
+data/saved_lectures.json
+/dist/
+*.log
+*.sqlite*
+*.onnx
+*.pt
